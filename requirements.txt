@@ -1,0 +1,21 @@
+# LLM framework
+langchain==1.4.10
+langgraph==1.2.25
+langgraph-checkpoint-sqlite==3.1.3
+langchain-google-genai==4.4.4
+langchain-groq==1.1.3
+
+# Search (RAG)
+langchain-huggingface==1.2.3
+sentence-transformers==6.3.0
+
+# Telegram
+python-telegram-bot[job-queue]==22.8
+
+# Files and settings
+openpyxl==3.1.5
+python-dotenv==1.2.5
+
+# Tests
+pytest==9.2.0
+pytest-asyncio==1.5.0

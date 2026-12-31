@@ -1,0 +1,18 @@
+# Keys and tokens
+.env
+.env.*
+!.env.example
+
+# Customer chats, questions and chat numbers
+storage/
+*.db*
+
+# The pharmacy's real files (delete these two lines only if the pharmacy agrees to publish them)
+data/products.xlsx
+data/routines.xlsx
+
+# Built on this computer
+.venv/
+__pycache__/
+.pytest_cache/
+~$*
